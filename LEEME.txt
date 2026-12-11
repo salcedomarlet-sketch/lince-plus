@@ -1,0 +1,36 @@
+LINCE+ — SITIO WEB EDUCATIVO
+================================
+
+ARCHIVOS
+- index.html: página principal.
+- servicios.html: apoyo con tareas, explicación de temas y asesorías.
+- recursos.html: materias y recursos de estudio.
+- blog.html: publicación "5 consejos para estudiar mejor" y contenido "¡Aprende sin estrés!".
+- nosotros.html: propósito del proyecto.
+- contacto.html: formulario demostrativo.
+- landing.html: página de campaña "¿Se acerca tu examen? ¡Prepárate con nosotros!".
+- style.css: colores, diseño adaptable y estilos.
+- script.js: menú móvil, filtro de recursos y respuesta demostrativa del formulario.
+
+CÓMO VER EL SITIO
+1. Descarga y descomprime el archivo ZIP.
+2. Abre la carpeta.
+3. Haz doble clic en index.html para abrirlo en el navegador.
+4. Usa el menú para recorrer las páginas.
+
+PERSONALIZACIÓN
+- Cambia textos, colores o imágenes desde los archivos HTML y style.css.
+- El formulario de contacto es solo demostrativo: no envía mensajes a una bandeja real.
+- Antes de publicar, agrega un correo o medio de contacto real y conecta el formulario a un servicio.
+- La página no incluye Google Analytics porque se necesita crear una propiedad GA4 y colocar el ID de medición real. No inventes ni reutilices un ID.
+- El recurso de hábitos de estudio de la UNAM se enlaza desde recursos.html.
+
+PUBLICAR CON GITHUB PAGES (según la guía A9)
+1. Crea un repositorio en GitHub.
+2. Sube todos los archivos manteniendo la estructura de la carpeta.
+3. En Settings > Pages, selecciona la rama principal y la carpeta raíz.
+4. Guarda y espera a que GitHub Pages genere la URL pública.
+5. Abre la URL y comprueba navegación, enlaces y vista en celular.
+
+NOTA
+Este prototipo usa HTML, CSS y JavaScript sin librerías externas. Es una base funcional para continuar el proyecto escolar.
